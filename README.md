@@ -58,3 +58,5 @@ Here are the script outputs that will be saved to the final project data folder:
 - `Plasma-Brain Differential Merged.csv`: matched RNA–protein effects.
 - **`RNA_plasma_correspondence.png`**: item of merit / main figure, showing matched effects, a linear fit and the Spearman correlation.
 
+## Preparation
+The "Preparation" folder contains the codex-compiled code from my previous research that will convert a downloaded .h5ad file from CellxGene into microglia_combined.rds that is used to initiate this project. This code is included here for reproducibility purposes, if the graders would like to understand how the microglia_combined.rds file was generated, but is outside the scope of this project.
