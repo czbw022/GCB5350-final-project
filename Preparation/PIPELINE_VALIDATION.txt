@@ -1,0 +1,4 @@
+PASS: synthetic source H5AD to MatrixMarket chunks to RDS chunks to combined RDS.
+PASS: all expected counts, cell order and donor metadata retained exactly.
+PASS: 69 selected microglia; three non-microglia excluded; two donor-preserving chunks.
+Fresh full public network download not executed.

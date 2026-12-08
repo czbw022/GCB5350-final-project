@@ -1,0 +1,13 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "h5py": "3.11.0",
+    "fsspec": "2024.6.1",
+    "aiohttp": "3.10.5"
+  },
+  "R": "4.4.2",
+  "R_dependency": "Matrix"
+}

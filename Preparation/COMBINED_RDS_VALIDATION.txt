@@ -1,0 +1,4 @@
+PASS: combined RDS reloads successfully.
+PASS: 34176 genes, 112785 nuclei, 585 donors.
+PASS: sparse counts, matching nucleus metadata and matching gene annotation.
+Preparation only: no new QC, normalization or DE in this combined input.
