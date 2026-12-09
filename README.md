@@ -32,17 +32,13 @@ The large RDS files are not a part of this github repo. Use the prepared files i
 ## Run the analysis
 
 Required R packages: `Matrix`, `dplyr`, `ggplot2`, `Seurat`, `edgeR` and `readxl`. The pre-specificed seed is 925.
-In cocalc, the script’s first line should be:
 
-```r
-setwd("~/P00_Final_Project_Data")
-```
-
-Run from a CoCalc terminal:
-
+To execute the main analysis script:
 ```bash
 Rscript ~/Final_Project_Analysis_Code.R
 ```
+
+In cocalc, the script’s first line will set working directory to P00_Final_Project_Data, read in the intermediate and input data files from there and produce all the outputs into the same folder.
 
 ## Workflow and outputs
 
